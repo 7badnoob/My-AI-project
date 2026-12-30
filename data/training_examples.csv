@@ -1,0 +1,37 @@
+question_text,crop,region,symptoms,problem_label,source_id,review_status
+My maize leaves have long yellow and brown streaks.,maize,,long yellow and brown streaks,maize_grey_leaf_spot,MAIZE001,curated_paraphrase
+Yellow-brown elongated streaks are appearing on my corn leaves.,maize,,yellow brown elongated streaks,maize_grey_leaf_spot,MAIZE001,curated_paraphrase
+My maize has long streak-like marks on its leaves.,maize,,long streak like marks,maize_grey_leaf_spot,MAIZE001,curated_paraphrase
+Why are long yellow and brown stripes appearing on my maize leaves?,maize,,yellow brown stripes,maize_grey_leaf_spot,MAIZE001,curated_paraphrase
+Many small brown spots are scattered over my maize leaves.,maize,,small scattered brown spots,maize_common_leaf_rust,MAIZE001,curated_paraphrase
+Small brown dots have appeared all over my corn leaves.,maize,,small brown dots,maize_common_leaf_rust,MAIZE001,curated_paraphrase
+My maize leaves have lots of tiny brown spots.,maize,,tiny brown spots,maize_common_leaf_rust,MAIZE001,curated_paraphrase
+Why are there many little brown marks on my maize foliage?,maize,,many little brown marks,maize_common_leaf_rust,MAIZE001,curated_paraphrase
+Long brown lesions are appearing on my maize leaves.,maize,,long brown lesions,maize_turcicum_leaf_blight,MAIZE001,curated_paraphrase
+My corn leaves have long brown damaged areas.,maize,,long brown damaged areas,maize_turcicum_leaf_blight,MAIZE001,curated_paraphrase
+I see elongated brown marks on my maize leaves.,maize,,elongated brown marks,maize_turcicum_leaf_blight,MAIZE001,curated_paraphrase
+What causes long brown patches on maize foliage?,maize,,long brown patches,maize_turcicum_leaf_blight,MAIZE001,curated_paraphrase
+My wheat leaves have small orange-brown spots.,wheat,,small orange brown spots,wheat_leaf_rust,WHEAT001,curated_paraphrase
+Orange brown blister-like marks are appearing on wheat leaves.,wheat,,orange brown blister like marks,wheat_leaf_rust,WHEAT001,curated_paraphrase
+There are small round rust-colored marks on my wheat.,wheat,,small round rust colored marks,wheat_leaf_rust,WHEAT001,curated_paraphrase
+Why do my wheat leaves have tiny orange-brown lesions?,wheat,,tiny orange brown lesions,wheat_leaf_rust,WHEAT001,curated_paraphrase
+My wheat stems have elongated reddish-brown blister-like lesions.,wheat,,elongated reddish brown lesions on stems,wheat_stem_rust,WHEAT001,curated_paraphrase
+Reddish brown rust marks are appearing on wheat stems.,wheat,,reddish brown rust marks on stems,wheat_stem_rust,WHEAT001,curated_paraphrase
+I see long rust-colored lesions on wheat stems and leaves.,wheat,,long rust colored lesions,wheat_stem_rust,WHEAT001,curated_paraphrase
+The wheat stem has elongated brown blister-like damage.,wheat,,elongated brown blister like damage,wheat_stem_rust,WHEAT001,curated_paraphrase
+My wheat leaves have long tan lesions with yellow edges.,wheat,,tan elongated lesions yellow margins,wheat_septoria,WHEAT001,curated_paraphrase
+There are elongated pale brown patches on my wheat leaves.,wheat,,elongated pale brown patches,wheat_septoria,WHEAT001,curated_paraphrase
+I see dark tiny structures inside tan spots on wheat leaves.,wheat,,dark structures inside tan spots,wheat_septoria,WHEAT001,curated_paraphrase
+Why are tan elongated spots with dark dots appearing on wheat?,wheat,,tan elongated spots dark dots,wheat_septoria,WHEAT001,curated_paraphrase
+Yellow blister-like marks are arranged in stripes on wheat leaves.,wheat,,yellow blister like stripes,wheat_stripe_rust,WHEAT001,curated_paraphrase
+My wheat leaves have yellow rust lines running along them.,wheat,,yellow rust lines,wheat_stripe_rust,WHEAT001,curated_paraphrase
+There are rows of yellow rust spots on my wheat leaves.,wheat,,rows of yellow rust spots,wheat_stripe_rust,WHEAT001,curated_paraphrase
+Why are yellow stripe-shaped lesions appearing on wheat?,wheat,,yellow stripe shaped lesions,wheat_stripe_rust,WHEAT001,curated_paraphrase
+My coffee leaves have orange powder underneath.,coffee,,orange powder on underside of leaves,coffee_leaf_rust,COFFEE001,curated_paraphrase
+There are orange powdery spots under my coffee leaves.,coffee,,orange powdery spots underneath leaves,coffee_leaf_rust,COFFEE001,curated_paraphrase
+The underside of my coffee leaves has orange spores.,coffee,,orange spores underneath leaves,coffee_leaf_rust,COFFEE001,curated_paraphrase
+Why are orange powder-like patches appearing below coffee leaves?,coffee,,orange powder like patches below leaves,coffee_leaf_rust,COFFEE001,curated_paraphrase
+My young coffee berries have black sunken spots.,coffee,,black sunken spots on young berries,coffee_berry_disease,COFFEE001,curated_paraphrase
+Dark sunken lesions are appearing on green coffee berries.,coffee,,dark sunken lesions on green berries,coffee_berry_disease,COFFEE001,curated_paraphrase
+Some of my coffee cherries have black patches and are drying.,coffee,,black patches on coffee cherries,coffee_berry_disease,COFFEE001,curated_paraphrase
+Why are dark sunken marks appearing on my coffee fruits?,coffee,,dark sunken marks on coffee fruits,coffee_berry_disease,COFFEE001,curated_paraphrase
